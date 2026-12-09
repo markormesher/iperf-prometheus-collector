@@ -7,7 +7,7 @@ jobs:
   check-root-go:
     runs-on: ubuntu-latest
     container:
-      image: docker.io/golang:1.27.5@sha256:ccd523e6cd65ed286bca5101102192dae1e801ee758c6a9cc4fe2555664e460c
+      image: docker.io/golang:1.27.5@sha256:6db9523eb7ed8157357b9730693b4f860d7b087b22b3beda68c31f222a90f3c4
     steps:
       - uses: markormesher/ci-resources/setup@81fe3835f8e9fd552e6c12fe7b8638cc3423edf1 # v0.10.1
       - env:
